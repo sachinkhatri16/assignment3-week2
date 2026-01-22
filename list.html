@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Student List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Student Management System</h1>
+        <p class="tagline">Efficiently Manage Student Records</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="list.html" class="active">Student List</a></li>
+        </ul>
+    </nav>
+
+    <section class="list-header">
+        <h2>Student Records</h2>
+        <p>Complete list of all enrolled students in the system.</p>
+    </section>
+
+    <section class="search-section">
+        <h3>Search Students</h3>
+        <form action="#" method="get" class="search-form">
+            <label for="search">Search by Name or ID:</label>
+            <input type="text" id="search" name="search" placeholder="Enter student name or ID">
+            <button type="submit" class="btn btn-search">Search</button>
+        </form>
+    </section>
+
+    <section class="filter-section">
+        <h3>Filter Options</h3>
+        <form action="#" method="get" class="filter-form">
+            <div class="filter-group">
+                <label for="department">Department:</label>
+                <select id="department" name="department">
+                    <option value="all">All Departments</option>
+                    <option value="cse">Computer Science</option>
+                    <option value="ece">Electronics</option>
+                    <option value="mech">Mechanical</option>
+                    <option value="civil">Civil</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="year">Year:</label>
+                <select id="year" name="year">
+                    <option value="all">All Years</option>
+                    <option value="1">First Year</option>
+                    <option value="2">Second Year</option>
+                    <option value="3">Third Year</option>
+                    <option value="4">Fourth Year</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="status">Status:</label>
+                <select id="status" name="status">
+                    <option value="all">All</option>
+                    <option value="active">Active</option>
+                    <option value="inactive">Inactive</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-filter">Apply Filter</button>
+        </form>
+    </section>
+
+    <section class="table-section">
+        <h3>Student Data Table</h3>
+        <p>Showing 15 of 524 students</p>
+        
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                    <th>Year</th>
+                    <th>CGPA</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>STU001</td>
+                    <td>Alice Johnson</td>
+                    <td>alice.j@student.edu</td>
+                    <td>Computer Science</td>
+                    <td>3rd Year</td>
+                    <td>3.85</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU002</td>
+                    <td>Bob Smith</td>
+                    <td>bob.s@student.edu</td>
+                    <td>Electronics</td>
+                    <td>2nd Year</td>
+                    <td>3.42</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU003</td>
+                    <td>Carol Williams</td>
+                    <td>carol.w@student.edu</td>
+                    <td>Mechanical</td>
+                    <td>4th Year</td>
+                    <td>3.91</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU004</td>
+                    <td>David Brown</td>
+                    <td>david.b@student.edu</td>
+                    <td>Civil</td>
+                    <td>1st Year</td>
+                    <td>3.20</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU005</td>
+                    <td>Emma Davis</td>
+                    <td>emma.d@student.edu</td>
+                    <td>Computer Science</td>
+                    <td>3rd Year</td>
+                    <td>3.78</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU006</td>
+                    <td>Frank Miller</td>
+                    <td>frank.m@student.edu</td>
+                    <td>Electronics</td>
+                    <td>2nd Year</td>
+                    <td>2.95</td>
+                    <td><span class="status-inactive">Inactive</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU007</td>
+                    <td>Grace Wilson</td>
+                    <td>grace.w@student.edu</td>
+                    <td>Computer Science</td>
+                    <td>4th Year</td>
+                    <td>3.95</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU008</td>
+                    <td>Henry Taylor</td>
+                    <td>henry.t@student.edu</td>
+                    <td>Mechanical</td>
+                    <td>1st Year</td>
+                    <td>3.55</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU009</td>
+                    <td>Ivy Anderson</td>
+                    <td>ivy.a@student.edu</td>
+                    <td>Civil</td>
+                    <td>3rd Year</td>
+                    <td>3.67</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU010</td>
+                    <td>Jack Thomas</td>
+                    <td>jack.t@student.edu</td>
+                    <td>Electronics</td>
+                    <td>2nd Year</td>
+                    <td>3.12</td>
+                    <td><span class="status-inactive">Inactive</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU011</td>
+                    <td>Karen Moore</td>
+                    <td>karen.m@student.edu</td>
+                    <td>Computer Science</td>
+                    <td>1st Year</td>
+                    <td>3.88</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU012</td>
+                    <td>Leo Jackson</td>
+                    <td>leo.j@student.edu</td>
+                    <td>Mechanical</td>
+                    <td>4th Year</td>
+                    <td>3.45</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU013</td>
+                    <td>Mia White</td>
+                    <td>mia.w@student.edu</td>
+                    <td>Civil</td>
+                    <td>2nd Year</td>
+                    <td>3.72</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU014</td>
+                    <td>Nathan Harris</td>
+                    <td>nathan.h@student.edu</td>
+                    <td>Electronics</td>
+                    <td>3rd Year</td>
+                    <td>3.33</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>STU015</td>
+                    <td>Olivia Martin</td>
+                    <td>olivia.m@student.edu</td>
+                    <td>Computer Science</td>
+                    <td>4th Year</td>
+                    <td>3.98</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td><a href="#" class="action-link">View</a> | <a href="#" class="action-link">Edit</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="pagination">
+        <p>Page Navigation:</p>
+        <a href="#" class="page-link">« First</a>
+        <a href="#" class="page-link">‹ Prev</a>
+        <a href="#" class="page-link active-page">1</a>
+        <a href="#" class="page-link">2</a>
+        <a href="#" class="page-link">3</a>
+        <a href="#" class="page-link">4</a>
+        <a href="#" class="page-link">5</a>
+        <a href="#" class="page-link">Next ›</a>
+        <a href="#" class="page-link">Last »</a>
+    </section>
+
+    <section class="table-legend">
+        <h3>Legend</h3>
+        <ul>
+            <li><span class="status-active">Active</span> - Currently enrolled student</li>
+            <li><span class="status-inactive">Inactive</span> - Student on leave or withdrawn</li>
+        </ul>
+    </section>
+
+    <section class="export-section">
+        <h3>Export Options</h3>
+        <p>Download student data in various formats:</p>
+        <a href="#" class="btn btn-export">Export as CSV</a>
+        <a href="#" class="btn btn-export">Export as PDF</a>
+        <a href="#" class="btn btn-export">Print List</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Student Management System. All Rights Reserved.</p>
+        <p>Designed for Educational Purposes</p>
+    </footer>
+</body>
+</html>

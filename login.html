@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Student Management System</h1>
+        <p class="tagline">Efficiently Manage Student Records</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html" class="active">Login</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="list.html">Student List</a></li>
+        </ul>
+    </nav>
+
+    <section class="login-section">
+        <div class="login-container">
+            <h2>User Login</h2>
+            <p>Please enter your credentials to access the system.</p>
+            
+            <form action="#" method="post" class="login-form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Select Role</label>
+                    <select id="role" name="role">
+                        <option value="student">Student</option>
+                        <option value="teacher">Teacher</option>
+                        <option value="admin">Administrator</option>
+                    </select>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="remember" name="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+
+                <button type="submit" class="btn btn-login">Login</button>
+            </form>
+
+            <div class="login-footer">
+                <p>Don't have an account? <a href="#">Register here</a></p>
+                <p><a href="#">Forgot Password?</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="login-info">
+        <h3>Login Instructions</h3>
+        <ol>
+            <li>Enter your registered username</li>
+            <li>Enter your email address</li>
+            <li>Enter your password</li>
+            <li>Select your role from the dropdown</li>
+            <li>Click the Login button</li>
+        </ol>
+        <p><strong>Note:</strong> If you are a new user, please contact the administrator to create your account.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Student Management System. All Rights Reserved.</p>
+        <p>Designed for Educational Purposes</p>
+    </footer>
+</body>
+</html>
